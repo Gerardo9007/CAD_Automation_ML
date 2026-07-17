@@ -1,0 +1,22 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+backend/poc.db
+backend/uploaded_data/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# bkit / omc session state (local tooling, not project source)
+.bkit/
+.omc/
+docs/.bkit-memory.json
+docs/.pdca-status.json
